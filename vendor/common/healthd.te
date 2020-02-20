@@ -15,3 +15,11 @@ allow healthd {
 allow healthd self:capability2 wake_alarm;
 allow healthd sysfs_graphics:dir r_dir_perms;
 allow healthd sysfs_graphics:file rw_file_perms;
+
+allow healthd kernel:system module_request;
+allow healthd proc:file read;
+allow healthd sysfs:file read;
+allow healthd device:dir read;
+allow healthd proc:file open;
+allow healthd sysfs:file open;
+allow healthd sysfs:file getattr;

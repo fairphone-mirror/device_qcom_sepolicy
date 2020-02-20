@@ -5,7 +5,7 @@ r_dir_file(ueventd, firmware_file)
 r_dir_file(ueventd, wifi_data_file)
 
 # For wifi to access  mnt_vendor_file
-r_dir_file(ueventd, mnt_vendor_file)
+#r_dir_file(ueventd, mnt_vendor_file)
 
 allow ueventd {
     { sysfs_type - usermodehelper }
@@ -21,3 +21,12 @@ allow ueventd {
 
 # For setting up various WIGIG files
 allow ueventd sysfs_bond0:file rw_file_perms;
+
+allow ueventd proc:file open;
+allow bootanim sysfs:file read;
+allow ueventd proc:file getattr;
+allow ueventd kernel:system module_request;
+allow ueventd proc:file read;
+allow time_daemon diag_device:chr_file open;
+
+allow ueventd tmpfs:blk_file { getattr setattr };

@@ -29,3 +29,5 @@ hal_client_domain(hal_power_default, hal_perf)
 allow hal_power {
     hbtp_kernel_sysfs
 }:file rw_file_perms;
+add_hwservice(hal_power, hal_lineage_power_hwservice)
+allow hal_power_default hal_lineage_power_hwservice:hwservice_manager add;

@@ -26,3 +26,12 @@
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 allow hal_light_default sysfs_graphics:file rw_file_perms;
+
+allow init hal_light_default_exec:file { getattr open read execute map };
+allow hal_light_default hal_light_default_exec:file { entrypoint open read execute getattr map };
+type_transition init hal_light_default_exec:process hal_light_default;
+allow init hal_light_default_exec:process transition;
+
+allow hal_light_default_exec init:fd use;
+allow hal_light_default_exec null_device:chr_file { read write };
+allow hal_light_default_exec self:file entrypoint;

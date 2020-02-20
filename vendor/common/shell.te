@@ -35,3 +35,6 @@ r_dir_file(shell, qti_logkit_pub_data_file)
 
 # allow shell permissions to perf
 get_prop(shell, vendor_mpctl_prop);
+
+allow shell_exec ctl_default_prop:property_service set;
+allow shell_exec ctl_rildaemon_prop:property_service set;

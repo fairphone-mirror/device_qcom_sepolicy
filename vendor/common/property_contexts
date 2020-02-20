@@ -265,3 +265,9 @@ vendor.qvr                       u:object_r:qvr_prop:s0
 #seccam hal service
 vendor.seccam_hal_service  u:object_r:vendor_seccam_prop:s0
 vendor.hyp_core_ctl        u:object_r:vendor_core_ctl_prop:s0
+#GURURAJ
+ro.sf.lcd_density             u:object_r:sf_lcd_density_prop:s0
+#from 7
+ctl.mpdecision             u:object_r:mpdecision_prop:s0
+qualcomm.perf.cores_online u:object_r:mpdecision_prop:s0
+sys.usb_uicc.              u:object_r:uicc_prop:s0

@@ -13,3 +13,5 @@ type dtseagleservice_service,     service_manager_type;
 type gba_auth_service,            service_manager_type;
 type mdtpdaemon_service,          service_manager_type;
 type qtitetherservice_service,    service_manager_type;
+#android 7
+type imscm_service,               system_api_service, service_manager_type;

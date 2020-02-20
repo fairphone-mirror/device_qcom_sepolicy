@@ -168,3 +168,18 @@ type qg_device, dev_type;
 
 #define qvr external sensor device
 type qvr_external_sensor_device, dev_type;
+
+# from 7
+#define usb_uicc_device for usb_uicc daemon
+type usb_uicc_device, dev_type;
+
+# Define splog device
+type splog_device, dev_type;
+
+# Define sec_nvm_jcos device
+type sec_nvm_jcos_device, dev_type;
+
+type voice_device, dev_type;
+
+# Define sec_nvm_sampleapp device
+type sec_nvm_sampleapp_device, dev_type;

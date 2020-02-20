@@ -61,3 +61,27 @@ allow init {
 
 allow init mnt_vendor_file:lnk_file r_file_perms;
 allow init nativetest_data_file:dir r_dir_perms;
+
+allow init functionfs:dir mounton;
+
+allow init proc:file { rw_file_perms setattr };
+allow init sysfs:file { setattr  };
+allow init sysfs_boot_adsp:file open;
+allow init sysfs_devices_system_cpu:file write;
+allow init sysfs_fm:file setattr;
+allow init sysfs_msm_power:file { open write };
+allow init shell_exec:process transition;
+allow init sysfs_wlan_fwpath:file setattr;
+
+allow init hal_light_default_exec:process { noatsecure rlimitinh siginh transition };
+
+allow init sysfs_leds:lnk_file read;
+
+allow tee system_prop:property_service set;
+
+allow init {
+    scheduler_sysfs
+}:file { setattr w_file_perms };
+
+allow init bluetooth_loader_exec:process transition;
+allow init bootselect_device:blk_file relabelto;

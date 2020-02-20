@@ -57,6 +57,7 @@ diag_use(wcnss_service)
 ')
 
 #binder_use(wcnss_service)
+
 use_vendor_per_mgr(wcnss_service)
 
 hwbinder_use(wcnss_service)
@@ -73,3 +74,28 @@ r_dir_file(wcnss_service, sysfs_net);
 
 # set property to vendor.wlan is enable
 set_prop(wcnss_service, vendor_wifi_prop);
+
+#============= wcnss_service ==============
+#allow wcnss_service diag_device:chr_file { read write };
+allow wcnss_service sysfs:file read;
+
+allow wcnss_service wifi_data_file:dir w_dir_perms;
+allow wcnss_service wifi_data_file:file create_file_perms;
+
+set_prop(wcnss_service, system_prop)
+
+allow wcnss_service wifi_vendor_data_file:dir w_dir_perms;
+
+allow wcnss_service persist_file:dir r_dir_perms;
+allow wcnss_service self:socket create_socket_perms;
+allowxperm wcnss_service self:socket ioctl msm_sock_ipc_ioctls;
+allow wcnss_service proc:file r_file_perms;
+allow wcnss_service sysfs_net:file rw_file_perms;
+allow wcnss_service sysfs_net:dir r_dir_perms;
+
+allow wcnss_service sysfs:file rw_file_perms;
+allow wcnss_service media_rw_data_file:dir create_dir_perms;
+allow wcnss_service persist_file:file { rw_file_perms setattr };
+allow wcnss_service dynamic_nv_data_file:file r_file_perms;
+allow wcnss_service dynamic_nv_data_file:dir r_dir_perms;
+#allow wcnss_service media_rw_data_file:file create_file_perms;

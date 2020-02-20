@@ -58,3 +58,8 @@ get_prop(rild, exported3_radio_prop)
 set_prop(rild, vendor_xlat_prop)
 get_prop(rild, vendor_rild_libpath_prop)
 get_prop(rild, vendor_dataqdp_prop)
+
+allow rild system_data_file:dir write;
+allow rild diag_device:chr_file { read write };
+
+allow rild radio_data_file:dir search;

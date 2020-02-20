@@ -103,3 +103,10 @@ allow location self:capability2 wake_alarm;
 
 #allow qdma prop
 get_prop(location, vendor_qdma_prop);
+
+allow location system_data_file:dir write;
+allow location system_data_file:dir add_name;
+allow location system_data_file:sock_file create;
+allow location system_data_file:dir remove_name;
+allow location system_data_file:sock_file unlink;
+allow location system_data_file:sock_file setattr;

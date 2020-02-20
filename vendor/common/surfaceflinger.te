@@ -42,3 +42,11 @@ allow surfaceflinger {
 allow surfaceflinger {
     sysfs_kgsl
 }:lnk_file r_file_perms;
+
+allow surfaceflinger sysfs:file read;
+allow surfaceflinger sysfs:file open;
+allow surfaceflinger sysfs:file getattr;
+allow surfaceflinger sf_lcd_density_prop:file read;
+
+allow surfaceflinger sf_lcd_density_prop:file open;
+allow surfaceflinger sf_lcd_density_prop:file getattr;

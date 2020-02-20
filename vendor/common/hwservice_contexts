@@ -94,3 +94,5 @@ vendor.qti.hardware.mlshal::IMlsVnc                          u:object_r:hal_mirr
 vendor.qti.hardware.cvp::ICvp                                u:object_r:hal_cvp_hwservice:s0
 vendor.qti.hardware.wifi.wifilearner::IWifiStats             u:object_r:hal_wifilearner_hwservice:s0
 vendor.qti.hardware.seccam::ISecCam                          u:object_r:hal_seccam_hwservice:s0
+#GURURAJ
+vendor.lineage.power::ILineagePower                           u:object_r:hal_lineage_power_hwservice:s0

@@ -28,7 +28,7 @@ type qdcmsocket_socket, file_type;
 
 # Define cnd socket and data file type
 type cnd_socket, file_type, mlstrustedobject;
-type cnd_data_file, file_type, data_file_type;
+type cnd_data_file, file_type, data_file_type,core_data_file_type;
 type chre_socket, file_type;
 
 # Define dpmd data file type
@@ -81,8 +81,8 @@ type sysfs_msmuart_file, sysfs_type, fs_type;
 
 # Storage RFS file types
 type rfs_system_file, file_type;
-type rfs_file, file_type, data_file_type;
-type rfs_shared_hlos_file, file_type, data_file_type;
+type rfs_file, file_type, data_file_type,core_data_file_type;
+type rfs_shared_hlos_file, file_type, data_file_type,core_data_file_type;
 type persist_rfs_file, file_type, vendor_persist_type;
 type persist_rfs_shared_hlos_file, file_type, vendor_persist_type;
 
@@ -114,8 +114,8 @@ type sysfs_poweron_alarm, sysfs_type, fs_type;
 type sysfs_mpdecision, fs_type, sysfs_type;
 type sysfs_rqstats, fs_type, sysfs_type;
 type sysfs_cpu_online, fs_type, sysfs_type;
-type mpctl_socket, file_type, mlstrustedobject;
-type mpctl_data_file, file_type, data_file_type;
+type mpctl_socket, file_type ,data_file_type,core_data_file_type, mlstrustedobject;
+type mpctl_data_file, file_type, data_file_type,core_data_file_type;
 
 #Define the files used by lm
 type lm_data_file, file_type, data_file_type;
@@ -138,7 +138,7 @@ type gamed_socket, file_type;
 
 #define the files writter during the operatio of iop
 type iop_socket, file_type;
-type iop_data_file, file_type, data_file_type;
+type iop_data_file, file_type, data_file_type,core_data_file_type;
 
 #Socket node needed by ims_data daemon
 type ims_socket, file_type;
@@ -153,8 +153,8 @@ type ssgqmig_socket, file_type, mlstrustedobject;
 type ssgtzd_socket, file_type, mlstrustedobject;
 
 #location file types
-type location_data_file, file_type, data_file_type;
-type location_socket, file_type, data_file_type;
+type location_data_file, file_type, data_file_type,core_data_file_type;
+type location_socket, file_type, data_file_type,core_data_file_type;
 type location_app_data_file, file_type, data_file_type;
 
 #File types required by mdm-helper
@@ -186,7 +186,7 @@ type persist_audio_file, file_type, vendor_persist_type;
 type vendor_tombstone_data_file, file_type, data_file_type;
 
 # Port-bridge file types
-type port_bridge_data_file, file_type, data_file_type;
+type port_bridge_data_file, file_type,core_data_file_type, data_file_type;
 
 #bluetooth firmware file types
 type bt_firmware_file, file_type, contextmount_type, vendor_file_type;
@@ -199,27 +199,27 @@ type vendor_mmi_socket, file_type;
 
 # hbtp config file
 type hbtp_cfg_file, file_type, vendor_file_type;
-type hbtp_log_file, file_type, data_file_type;
+type hbtp_log_file, file_type, data_file_type,core_data_file_type;
 type hbtp_kernel_sysfs, fs_type, sysfs_type;
 
 type persist_usf_file, file_type, vendor_persist_type;
 
 #qfp-daemon
-type qfp-daemon_data_file, file_type, data_file_type;
+type qfp-daemon_data_file, file_type, data_file_type,core_data_file_type;
 type persist_qti_fp_file, file_type, vendor_persist_type;
 
 # imshelper_app file types
 type imshelper_app_data_file, file_type, data_file_type;
 
 # RIDL data files
-type RIDL_data_file, file_type, data_file_type;
-type RIDL_socket, file_type, data_file_type;
+type RIDL_data_file, file_type, data_file_type,core_data_file_type;
+type RIDL_socket, file_type, data_file_type,core_data_file_type;
 
 # qti_logkit data files (privileged and public)
-type qti_logkit_priv_data_file, file_type, data_file_type;
-type qti_logkit_pub_data_file, file_type, data_file_type;
-type qti_logkit_priv_socket, file_type, data_file_type;
-type qti_logkit_pub_socket, file_type, mlstrustedobject, data_file_type;
+type qti_logkit_priv_data_file, file_type, data_file_type,core_data_file_type;
+type qti_logkit_pub_data_file, file_type, data_file_type,core_data_file_type;
+type qti_logkit_priv_socket, file_type, data_file_type,core_data_file_type;
+type qti_logkit_pub_socket, file_type, mlstrustedobject, data_file_type,core_data_file_type;
 
 # used for /dsp files
 type adsprpcd_file, file_type, mlstrustedobject, vendor_file_type;
@@ -232,10 +232,10 @@ type regionalization_file, file_type , vendor_persist_type;
 type vendor_carrier_file, file_type, vendor_file_type;
 
 # /data/system/swap/swapfile - swapfile
-type swap_data_file, file_type, data_file_type;
+type swap_data_file, file_type, data_file_type,core_data_file_type;
 
 # dynamic nv files
-type dynamic_nv_data_file, file_type, data_file_type;
+type dynamic_nv_data_file, file_type, data_file_type,core_data_file_type;
 
 # Wifi Data file
 type wifi_vendor_data_file, file_type, data_file_type;
@@ -337,7 +337,7 @@ type data_tzstorage_file, file_type, data_file_type;
 type tlocd_data_file, file_type, data_file_type;
 
 #DRM files
-type data_qsee_file, file_type, data_file_type;
+type data_qsee_file, file_type, data_file_type,core_data_file_type;
 
 #secure touch
 type sysfs_sectouch, sysfs_type, fs_type;
@@ -389,3 +389,47 @@ type sysfs_vservices, sysfs_type, fs_type;
 
 # rmnet module files
 type sysfs_rmnet, fs_type, sysfs_type;
+
+#pixel
+type sysfs_msm_subsys, sysfs_type, fs_type;
+type sysfs_rmtfs, sysfs_type, fs_type;
+type sysfs_msm_subsys_restart, sysfs_type, fs_type;
+
+type scheduler_sysfs, fs_type, sysfs_type;
+#type read_ahead_kb_sysfs, sysfs_type, fs_type;
+
+#added from 7
+type data_test_data_file, file_type, data_file_type,core_data_file_type;
+type seemp_file, file_type,data_file_type;
+type diag_data_file, file_type, data_file_type,core_data_file_type;
+type sensors_data_file, file_type, data_file_type,core_data_file_type;
+#type sysfs_thermal, sysfs_type, fs_type, mlstrustedobject;
+#type spss_data_file, file_type, data_file_type;
+#mm-qcamera-daemon socket
+type camera_socket, file_type,core_data_file_type,data_file_type;
+
+#Define the sysfs files for usb_uicc_daemon
+type sysfs_usb_uicc, sysfs_type, fs_type;
+type qlogd_data_file, file_type,data_file_type,core_data_file_type;
+type display_misc_file, file_type, data_file_type,core_data_file_type;
+type ipacm_data_file, file_type, data_file_type,core_data_file_type;
+#Define the files written during the operation of mmi
+type mmi_data_file, file_type, data_file_type;
+type usf_data_file, file_type, data_file_type,core_data_file_type;
+type dts_data_file, file_type, data_file_type,core_data_file_type;
+#seemp socket
+#type seempdw_socket, file_type, mlstrustedobject;
+#qsee_svc_app file types
+type qsee_svc_app_data_file, file_type, data_file_type;
+
+# audio pp notifier files
+type audio_pp_data_file, file_type, data_file_type,core_data_file_type;
+
+
+# subsystem_ramdump files
+type ssr_ramdump_data_file, file_type, data_file_type,core_data_file_type;
+type regionalization_data_file, file_type, data_file_type,core_data_file_type;
+type qdma_app_data_file, file_type, data_file_type;
+type spss_data_file, file_type, data_file_type,core_data_file_type;
+type per_mgr_exec, exec_type, file_type;
+type qdma_data_file, file_type, data_file_type,core_data_file_type;
