@@ -166,6 +166,9 @@ get_prop(system_server, vendor_audio_prop)
 hal_client_domain(system_server, hal_wifilearner)
 
 # For 10
-allow system_server sensors_device:chr_file getattr;
 allow system_server sensors_socket:sock_file write;
 allow system_server proc:file open;
+
+#sensor related changes for Android 9
+allow system_server sensors_device:chr_file { getattr open};
+allow system_server sensors:unix_stream_socket connectto;
