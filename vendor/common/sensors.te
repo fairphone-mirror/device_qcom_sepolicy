@@ -89,3 +89,10 @@ r_dir_file(sensors, adsprpcd_file)
 get_prop(sensors, adsprpc_prop)
 
 allow sensors mnt_vendor_file:lnk_file r_file_perms;
+
+#Android 9 changes
+allow sensors persist_file:dir { getattr search };
+allow sensors sensor_calibration_file:file { getattr read write open };
+allow sensors persist_file:dir r_dir_perms;
+allow sensors diag_device:chr_file { getattr read write open };
+allow sensors sensors_socket:sock_file create_file_perms;

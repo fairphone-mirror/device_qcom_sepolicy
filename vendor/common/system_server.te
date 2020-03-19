@@ -203,3 +203,8 @@ hal_client_domain(system_server, hal_wifilearner)
 r_dir_file(system_server, sysfs_kgsl_proc);
 
 allow system_server { system_app_data_file bluetooth_data_file nfc_data_file radio_data_file shell_data_file app_data_file }:file map;
+
+#sensor related changes for Android 9
+allow system_server sensors_device:chr_file { getattr open};
+allow system_server sensors_socket:sock_file write;
+allow system_server sensors:unix_stream_socket connectto;

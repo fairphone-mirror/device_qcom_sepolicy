@@ -113,7 +113,6 @@
 /dev/socket/netmgr(/.*)?                        u:object_r:netmgrd_socket:s0
 /dev/socket/dataqti(/.*)?                       u:object_r:dataqti_socket:s0
 /dev/socket/dataadpl(/.*)?                      u:object_r:dataadpl_socket:s0
-/dev/socket/sensor_ctl_socket                   u:object_r:sensors_socket:s0
 /dev/socket/cnd                                 u:object_r:cnd_socket:s0
 /dev/socket/nims                                u:object_r:cnd_socket:s0
 /dev/socket/thermal-send-client                 u:object_r:thermal_socket:s0
