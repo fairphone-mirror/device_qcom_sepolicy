@@ -1,1 +1,5 @@
 r_dir_file(logd, location_app)
+
+allow logd bluetooth_loader_exec:file getattr;
+allow logd shell_exec:dir search;
+allow logd shell_exec:file read;

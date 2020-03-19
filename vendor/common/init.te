@@ -89,4 +89,5 @@ allow init bootselect_device:blk_file relabelto;
 
 #For 10
 allow init system_file:file mounton;
-
+allow init hal_usb_default_exec:process transition;
+allow init shell_exec:dir search;

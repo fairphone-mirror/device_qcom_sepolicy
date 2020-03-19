@@ -37,3 +37,6 @@ allow init hal_usb_default_exec:file { getattr open read execute map };
 allow hal_usb_default hal_usb_default_exec:file { entrypoint open read execute getattr map };
 type_transition init hal_usb_default_exec:process hal_usb_default;
 allow init hal_usb_default_exec:process transition;
+
+allow hal_usb_default_exec init:process sigchld;
+allow hal_usb_default_exec self:file entrypoint;

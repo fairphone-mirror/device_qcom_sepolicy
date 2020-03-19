@@ -29,3 +29,6 @@ hal_client_domain(hal_power_default, hal_perf)
 allow hal_power {
     hbtp_kernel_sysfs
 }:file rw_file_perms;
+
+# For 10
+allow hal_power_default debugfs:file { getattr};
