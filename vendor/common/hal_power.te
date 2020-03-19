@@ -31,3 +31,5 @@ allow hal_power {
 }:file rw_file_perms;
 add_hwservice(hal_power, hal_lineage_power_hwservice)
 allow hal_power_default hal_lineage_power_hwservice:hwservice_manager add;
+
+allow hal_power_default debugfs:file { getattr};

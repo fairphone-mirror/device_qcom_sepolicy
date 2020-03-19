@@ -269,5 +269,5 @@ allow qti_init_shell sf_lcd_density_prop:property_service set;
 
 allow qti_init_shell rootfs:file entrypoint;
 allow qti_init_shell self:capability sys_resource;
-allow qti_init_shell shell_exec:file { getattr read };
+allow qti_init_shell shell_exec:file r_file_perms;
 allow qti_init_shell toolbox_exec:file rx_file_perms;

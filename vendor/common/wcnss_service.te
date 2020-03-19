@@ -4,6 +4,11 @@ type wcnss_service_exec, exec_type, vendor_file_type, file_type;
 init_daemon_domain(wcnss_service)
 net_domain(wcnss_service)
 
+allow init wcnss_service_exec:file { getattr open read execute map };
+allow wcnss_service wcnss_service_exec:file { entrypoint open read execute getattr map };
+type_transition init wcnss_service_exec:process wcnss_service;
+allow init wcnss_service_exec:process transition;
+
 allow wcnss_service wcnss_device:chr_file rw_file_perms;
 
 qmux_socket(wcnss_service);

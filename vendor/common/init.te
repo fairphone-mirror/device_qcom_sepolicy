@@ -85,3 +85,6 @@ allow init {
 
 allow init bluetooth_loader_exec:process transition;
 allow init bootselect_device:blk_file relabelto;
+
+allow init hal_usb_default_exec:process transition;
+allow init shell_exec:dir search;
