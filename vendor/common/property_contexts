@@ -271,3 +271,10 @@ ro.sf.lcd_density             u:object_r:sf_lcd_density_prop:s0
 ctl.mpdecision             u:object_r:mpdecision_prop:s0
 qualcomm.perf.cores_online u:object_r:mpdecision_prop:s0
 sys.usb_uicc.              u:object_r:uicc_prop:s0
+
+wc_transport.              u:object_r:bluetooth_prop:s0
+
+ro.qualcomm.bluetooth.     u:object_r:bluetooth_prop:s0
+
+ro.qualcomm.bt.hci_transport  u:object_r:bluetooth_prop:s0
+ro.bluetooth.              u:object_r:bluetooth_prop:s0

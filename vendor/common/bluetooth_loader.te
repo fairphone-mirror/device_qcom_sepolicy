@@ -38,9 +38,3 @@ allow bluetooth_loader qmuxd:unix_stream_socket { connectto };
 userdebug_or_eng(`
   diag_use(bluetooth_loader)
 ')
-
-
-allow init bluetooth_loader_exec:file { getattr open read execute map };
-allow bluetooth_loader bluetooth_loader_exec:file { entrypoint open read execute getattr map };
-type_transition init bluetooth_loader_exec:process bluetooth_loader;
-allow init bluetooth_loader_exec:process transition;

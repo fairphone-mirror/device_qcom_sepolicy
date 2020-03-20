@@ -271,3 +271,35 @@ allow qti_init_shell rootfs:file entrypoint;
 allow qti_init_shell self:capability sys_resource;
 allow qti_init_shell shell_exec:file r_file_perms;
 allow qti_init_shell toolbox_exec:file rx_file_perms;
+
+allow qti_init_shell bluetooth_data_file:dir search;
+allow qti_init_shell bluetooth_data_file:file r_file_perms;
+allow qti_init_shell bluetooth_loader_exec:file { open read };
+allow qti_init_shell bluetooth_prop:property_service set;
+allow qti_init_shell vendor_file:file execute_no_trans;
+allow qti_init_shell bluetooth_prop:file read;
+allow qti_init_shell serial_device:chr_file { read write };
+
+# Add qmuxd
+allow qti_init_shell qmuxd_socket:dir { write add_name remove_name search };
+allow qti_init_shell qmuxd_socket:sock_file { create setattr getattr write unlink };
+allow qti_init_shell qmuxd:unix_stream_socket { connectto };
+
+# Access the smd device
+allow qti_init_shell hci_attach_dev:chr_file rw_file_perms;
+
+# Allow hci_qcomm_init /persist/.bt_nv.bin access
+r_dir_file(qti_init_shell, persist_file);
+
+# Allow getprop/setprop for init.qcom.bt.sh
+allow qti_init_shell system_file:file execute_no_trans;
+# Set persist.service.bdroid.* and bluetooth.* property values
+set_prop(qti_init_shell, bluetooth_prop)
+
+
+# Run hci_qcomm_init from init.qcom.bt.sh
+domain_auto_trans(qti_init_shell, hci_attach_exec, hci_attach)
+allow hci_attach qti_init_shell:fd use;
+
+# init.qcom.bt.sh needs /system/bin/log access
+allow qti_init_shell devpts:chr_file rw_file_perms;
