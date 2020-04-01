@@ -45,7 +45,7 @@ unix_socket_connect(netmgrd, cnd, cnd);
 qmux_socket(netmgrd);
 
 #Allow writing of ipv6 network properties
-allow netmgrd { proc_net }:file rw_file_perms;
+allow netmgrd { proc_net sysfs }:file rw_file_perms;
 
 allow netmgrd self:socket create_socket_perms;
 
@@ -91,5 +91,14 @@ allow netmgrd {shell_exec toolbox_exec}:file rx_file_perms;
 allow netmgrd net_data_file:dir read;
 allow netmgrd system_file:file execute_no_trans;
 allow netmgrd servicemanager:binder call;
+unix_socket_connect(netmgrd, property, init)
+allow netmgrd { system_prop net_radio_prop }:property_service set;
+allow netmgrd shell_exec:file rx_file_perms;
+
+allow netmgrd shell_exec:file execute;
+allow netmgrd shell_exec:file { getattr execute };
+allow netmgrd toolbox_exec:file { getattr execute };
+allow netmgrd toolbox_exec:file { open read };
+allow netmgrd toolbox_exec:file execute_no_trans;
 #allow netmgrd netd_exec:service_manager find;
 

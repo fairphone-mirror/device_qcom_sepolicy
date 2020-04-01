@@ -44,3 +44,6 @@ allow shell {
 	device_config_runtime_native_boot_prop
 }:file {read open getattr};
 
+allow shell_exec init:fd use;
+allow shell_exec self:file entrypoint;
+

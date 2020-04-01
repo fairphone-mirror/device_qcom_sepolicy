@@ -49,3 +49,19 @@ userdebug_or_eng(`
 hal_client_domain(radio, hal_perf)
 
 get_prop(radio, qcom_ims_prop)
+
+allow radio qmuxd_socket:dir search;
+
+# Talks to qmuxd via the qmux_radio socket.
+qmux_socket(radio)
+
+#Need permission to execute dpmd talk to radio layer
+#unix_socket_connect(radio, dpmd, dpmd)
+
+# Radio apps needs to communicate with IMS using ims_socket
+unix_socket_connect(radio, ims, ims)
+
+#allow radio self:socket create_socket_perms;
+
+#Allow radio service to talk to imscm through binder
+binder_call(radio, imscm)

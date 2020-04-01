@@ -195,3 +195,6 @@ type sf_lcd_density_prop, property_type;
 #from 7
 type mpdecision_prop, property_type;
 type uicc_prop, property_type, property_type;
+
+type ctl_qmuxd_prop, property_type;
+type ctl_netmgrd_prop, property_type;

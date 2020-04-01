@@ -74,7 +74,7 @@ hal_client_domain(wcnss_service, hal_perf)
 r_dir_file(wcnss_service, sysfs_net);
 
 #============= wcnss_service ==============
-#allow wcnss_service diag_device:chr_file { read write };
+allow wcnss_service diag_device:chr_file { read write open };
 allow wcnss_service sysfs:file read;
 
 allow wcnss_service wifi_data_file:dir w_dir_perms;
@@ -96,3 +96,5 @@ allow wcnss_service media_rw_data_file:dir create_dir_perms;
 allow wcnss_service persist_file:file { rw_file_perms setattr };
 allow wcnss_service dynamic_nv_data_file:file r_file_perms;
 allow wcnss_service dynamic_nv_data_file:dir r_dir_perms;
+
+allow wcnss_service persist_file:dir create_dir_perms;
