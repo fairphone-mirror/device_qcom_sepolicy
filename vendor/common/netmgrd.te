@@ -45,7 +45,7 @@ unix_socket_connect(netmgrd, cnd, cnd);
 qmux_socket(netmgrd);
 
 #Allow writing of ipv6 network properties
-allow netmgrd { proc_net }:file rw_file_perms;
+allow netmgrd { proc_net sysfs }:file rw_file_perms;
 
 #Allow execution of commands in shell
 allow netmgrd system_file:file x_file_perms;
@@ -96,3 +96,14 @@ allow netmgrd sysfs_rmnet:file rw_file_perms;
 userdebug_or_eng(`
   r_dir_file(netmgrd, sysfs_diag)
 ')
+
+unix_socket_connect(netmgrd, property, init)
+allow netmgrd { system_prop net_radio_prop }:property_service set;
+allow netmgrd shell_exec:file rx_file_perms;
+
+allow netmgrd shell_exec:file execute;
+allow netmgrd shell_exec:file { getattr execute };
+allow netmgrd sysfs:file read;
+allow netmgrd toolbox_exec:file { getattr execute };
+allow netmgrd toolbox_exec:file { open read };
+allow netmgrd toolbox_exec:file execute_no_trans;

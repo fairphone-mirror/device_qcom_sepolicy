@@ -88,3 +88,13 @@ allow init bootselect_device:blk_file relabelto;
 
 allow init hal_usb_default_exec:process transition;
 allow init shell_exec:dir search;
+
+allow init {
+    cache_file
+    firmware_file
+    persist_file
+    storage_file
+}:dir mounton;
+allow init shell_exec:process rlimitinh;
+allow init socket_device:sock_file { create setattr unlink };
+allow init sysfs_msm_perf:file { open write };

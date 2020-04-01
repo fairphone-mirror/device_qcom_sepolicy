@@ -303,3 +303,8 @@ allow hci_attach qti_init_shell:fd use;
 
 # init.qcom.bt.sh needs /system/bin/log access
 allow qti_init_shell devpts:chr_file rw_file_perms;
+
+set_prop(qti_init_shell, ctl_qmuxd_prop)
+set_prop(qti_init_shell, ctl_netmgrd_prop)
+
+allow qti_init_shell ctl_start_prop:property_service set;

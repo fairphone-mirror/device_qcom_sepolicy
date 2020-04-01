@@ -7,6 +7,9 @@ r_dir_file(ueventd, wifi_data_file)
 # For wifi to access  mnt_vendor_file
 #r_dir_file(ueventd, mnt_vendor_file)
 
+# Allow persist_file access to wcnss bin
+r_dir_file(ueventd, persist_file)
+
 allow ueventd {
     { sysfs_type - usermodehelper }
     sysfs_battery_supply
@@ -30,3 +33,5 @@ allow ueventd proc:file read;
 allow time_daemon diag_device:chr_file open;
 
 allow ueventd tmpfs:blk_file { getattr setattr };
+
+allow ueventd persist_file:dir search;

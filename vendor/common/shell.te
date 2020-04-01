@@ -38,3 +38,6 @@ get_prop(shell, vendor_mpctl_prop);
 
 allow shell_exec ctl_default_prop:property_service set;
 allow shell_exec ctl_rildaemon_prop:property_service set;
+
+allow shell_exec init:fd use;
+allow shell_exec self:file entrypoint;

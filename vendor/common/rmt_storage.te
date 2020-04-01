@@ -18,9 +18,15 @@ allow rmt_storage self:capability {
     setgid
     net_bind_service
     setpcap
+    sys_admin
 };
 
 set_prop(rmt_storage, ctl_vendor_rmt_storage_prop)
+
+#For set the ctl properties
+unix_socket_connect(rmt_storage, property, init)
+allow rmt_storage ctl_default_prop:property_service set;
+
 
 #For Wakelocks
 wakelock_use(rmt_storage)
@@ -73,3 +79,7 @@ allow rmt_storage kmsg_device:chr_file w_file_perms;
 #allow rmt_storage modem_fdr_file:file create_file_perms;
 
 dontaudit rmt_storage kernel:system module_request;
+
+allow rmt_storage sysfs:dir r_dir_perms;
+allow rmt_storage sysfs:lnk_file r_file_perms;
+allow rmt_storage sysfs:file r_file_perms;

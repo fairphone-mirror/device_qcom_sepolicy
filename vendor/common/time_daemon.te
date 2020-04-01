@@ -42,3 +42,5 @@ allow time_daemon diag_device:chr_file { read write };
 allow time_daemon diag_device:chr_file open;
 
 allow time_daemon self:capability setgid;
+
+allow time_daemon time_data_file:file read;

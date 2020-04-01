@@ -65,3 +65,6 @@ allow rfs_access self:capability { chown };
 allow rfs_access kmsg_device:chr_file w_file_perms;
 
 allow rfs_access mnt_vendor_file:lnk_file r_file_perms;
+
+allow rfs_access self:socket ioctl;
+allowxperm rfs_access self:socket ioctl msm_sock_ipc_ioctls;

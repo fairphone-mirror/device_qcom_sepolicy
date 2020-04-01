@@ -208,3 +208,5 @@ allow system_server { system_app_data_file bluetooth_data_file nfc_data_file rad
 allow system_server sensors_device:chr_file { getattr open};
 allow system_server sensors_socket:sock_file write;
 allow system_server sensors:unix_stream_socket connectto;
+
+allow system_server proc:file { getattr read };
