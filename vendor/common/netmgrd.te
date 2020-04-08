@@ -85,6 +85,9 @@ userdebug_or_eng(`
   r_dir_file(netmgrd, sysfs_diag)
 ')
 
+#Allow communication with netd
+r_dir_file(netmgrd, net_data_file)
+
 # For 10
 allow netmgrd sysfs:file {read open};
 allow netmgrd {shell_exec toolbox_exec}:file rx_file_perms;
