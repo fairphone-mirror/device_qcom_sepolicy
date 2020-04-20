@@ -280,3 +280,7 @@ ro.qualcomm.bluetooth.     u:object_r:bluetooth_prop:s0
 
 ro.qualcomm.bt.hci_transport  u:object_r:bluetooth_prop:s0
 ro.bluetooth.              u:object_r:bluetooth_prop:s0
+
+sys.usb.controller         u:object_r:sys_usb_controller_prop:s0
+sys.usb.configfs           u:object_r:sys_usb_configfs_prop:s0
+sys.usb.tethering          u:object_r:sys_usb_tethering_prop:s0

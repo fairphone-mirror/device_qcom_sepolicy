@@ -210,3 +210,8 @@ type uicc_prop, property_type, property_type;
 
 type ctl_qmuxd_prop, property_type;
 type ctl_netmgrd_prop, property_type;
+
+type sys_usb_controller_prop, property_type;
+type sys_usb_configfs_prop, property_type;
+
+type sys_usb_tethering_prop, property_type;

@@ -307,4 +307,7 @@ allow qti_init_shell devpts:chr_file rw_file_perms;
 set_prop(qti_init_shell, ctl_qmuxd_prop)
 set_prop(qti_init_shell, ctl_netmgrd_prop)
 
+set_prop(qti_init_shell, sys_usb_controller_prop)
+set_prop(qti_init_shell, sys_usb_configfs_prop)
+
 allow qti_init_shell ctl_start_prop:property_service set;
