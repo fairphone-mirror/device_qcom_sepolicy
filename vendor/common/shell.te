@@ -41,3 +41,6 @@ allow shell_exec ctl_rildaemon_prop:property_service set;
 
 allow shell_exec init:fd use;
 allow shell_exec self:file entrypoint;
+
+# Some CTS tests read the LCD density prop through the shell
+get_prop(shell, sf_lcd_density_prop)
