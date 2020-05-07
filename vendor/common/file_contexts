@@ -927,8 +927,8 @@
 /system/bin/quipc_igsn                          u:object_r:location_exec:s0
 #/system/bin/lowi-server                         u:object_r:location_exec:s0
 /system/bin/location-mq                         u:object_r:location_exec:s0
-#/system/bin/xtwifi-inet-agent                   u:object_r:location_exec:s0
-#/system/bin/xtwifi-client                       u:object_r:location_exec:s0
+/system/bin/xtwifi-inet-agent                   u:object_r:location_exec:s0
+/system/bin/xtwifi-client                       u:object_r:location_exec:s0
 #/system/bin/garden_app                          u:object_r:location_exec:s0
 #/system/bin/DR_AP_Service                       u:object_r:location_exec:s0
 /system/bin/gpsone_daemon                       u:object_r:location_exec:s0
