@@ -25,6 +25,7 @@ neverallow {
     coredomain
     -init
     -ueventd
+    -platform_app
     -vold
     } vendor_persist_type: { dir file } *;
 
