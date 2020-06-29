@@ -44,3 +44,8 @@ allow shell_exec self:file entrypoint;
 
 # Some CTS tests read the LCD density prop through the shell
 get_prop(shell, sf_lcd_density_prop)
+
+# Allow CTS/Tradefed to ready battery data
+allow shell sysfs_battery_supply:dir search;
+allow shell sysfs_battery_supply:file r_file_perms;
+allow shell sysfs_usb_supply:dir search;
