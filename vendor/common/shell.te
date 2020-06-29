@@ -47,3 +47,7 @@ allow shell {
 allow shell_exec init:fd use;
 allow shell_exec self:file entrypoint;
 
+# Allow CTS/Tradefed to ready battery data
+allow shell sysfs_battery_supply:dir search;
+allow shell sysfs_battery_supply:file r_file_perms;
+allow shell sysfs_usb_supply:dir search;
