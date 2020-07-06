@@ -34,13 +34,9 @@ allowxperm time_daemon self:socket ioctl msm_sock_ipc_ioctls;
 
 get_prop(time_daemon, vendor_time_service_prop);
 
-allow time_daemon self:capability setuid;
-allow time_daemon sysfs:file read;
+# FP2: Additional permissions required for the deprecated time_daemon version
+allow time_daemon diag_device:chr_file { open read write };
+allow time_daemon self:capability { setuid setgid };
+allow time_daemon sysfs:file { open read };
 allow time_daemon time_data_file:dir search;
-allow time_daemon sysfs:file open;
-allow time_daemon diag_device:chr_file { read write };
-allow time_daemon diag_device:chr_file open;
-
-allow time_daemon self:capability setgid;
-
 allow time_daemon time_data_file:file read;
