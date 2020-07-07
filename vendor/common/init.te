@@ -65,12 +65,20 @@ allow init mnt_vendor_file:lnk_file r_file_perms;
 
 allow init functionfs:dir mounton;
 
+allow init cgroup:file write;
+
 allow init proc:file { rw_file_perms setattr };
 allow init sysfs:file { setattr  };
 allow init sysfs_boot_adsp:file open;
+allow init sysfs_cpu_boost:file { open write };
+allow init sysfs_devfreq:file { open write };
+allow init sysfs_devfreq:lnk_file read;
 allow init sysfs_devices_system_cpu:file write;
 allow init sysfs_fm:file setattr;
+allow init sysfs_kgsl:file { open write };
+allow init sysfs_mmc_host:file write;
 allow init sysfs_msm_power:file { open write };
+allow init sysfs_thermal:file write;
 allow init shell_exec:process transition;
 allow init sysfs_wlan_fwpath:file setattr;
 
