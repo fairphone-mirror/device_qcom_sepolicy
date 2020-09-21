@@ -32,3 +32,9 @@ r_dir_file(hal_memtrack_default, sysfs_kgsl_proc);
 # Grant access if that's the case; don't log denials for other processes.
 allow hal_memtrack_default surfaceflinger:file read;
 dontaudit hal_memtrack_default { domain -surfaceflinger }:file read;
+
+#Related to thermal-engine
+allow hal_memtrack_default thermal-engine:dir search;
+allow hal_memtrack_default thermal-engine:file { getattr open };
+allow hal_memtrack_default thermalserviced:dir search;
+allow hal_memtrack_default thermalserviced:file { getattr open };
