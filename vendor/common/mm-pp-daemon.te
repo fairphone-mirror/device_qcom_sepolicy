@@ -45,7 +45,7 @@ userdebug_or_eng(`
   # This allows pp-daemon to use shell commands to blank
   # the display - it uses input keyevent to do this
   allow mm-pp-daemon { vendor_shell_exec
-                      #zygote_exec 
+                      #zygote_exec
   }:file rx_file_perms;
   allow mm-pp-daemon self:process ptrace;
 
@@ -72,3 +72,10 @@ allow mm-pp-daemon init:unix_stream_socket { listen accept };
 
 # access lcd-backlight
 r_dir_file(mm-pp-daemon, sysfs_leds)
+
+# For 10
+allow mm-pp-daemon sysfs:file {read open getattr};
+allow mm-pp-daemon property_socket:sock_file write;
+allow mm-pp-daemon ion_device:chr_file write;
+allow mm-pp-daemon diag_device:chr_file {read write open ioctl};
+allow mm-pp-daemon system_prop:property_service set;

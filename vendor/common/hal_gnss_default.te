@@ -1,0 +1,6 @@
+# For 10
+allow hal_gnss_default sysfs:file {read open};
+allow hal_gnss_default qmuxd_socket:dir {write add_name};
+allow hal_gnss_default qmuxd_socket:sock_file {create write};
+allow hal_gnss_default qmuxd:unix_stream_socket connectto;
+allow hal_gnss_default system_data_file:fifo_file {setattr read write open};

@@ -246,3 +246,19 @@ allow qti_init_shell sysfs_android_usb:file rw_file_perms;
 
 # allow read permisison for hvdcp_opti properties
 get_prop(qti_init_shell,  hvdcp_opti_prop)
+
+allow qti_init_shell sf_lcd_density_prop:property_service set;
+
+#allow qti_init_shell rootfs:file entrypoint;
+allow qti_init_shell self:capability sys_resource;
+allow qti_init_shell shell_exec:file { getattr read };
+allow qti_init_shell toolbox_exec:file rx_file_perms;
+
+# For 10
+allow qti_init_shell vendor_file:file execute_no_trans;
+allow qti_init_shell hci_attach_dev:chr_file {read write open ioctl};
+allow qti_init_shell bluetooth_prop:file {read open getattr};
+allow qti_init_shell diag_device:chr_file {read write open};
+allow qti_init_shell qmuxd_socket:dir {write add_name};
+allow qti_init_shell qmuxd_socket:sock_file {create write};
+allow qti_init_shell qmuxd:unix_stream_socket connectto;

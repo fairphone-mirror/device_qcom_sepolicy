@@ -59,3 +59,6 @@ allow cameraserver hal_allocator:fd use;
 userdebug_or_eng(`
 binder_call(cameraserver, hal_graphics_composer)
 ')
+
+# For 10
+allow cameraserver mm-qcamerad:unix_dgram_socket sendto;

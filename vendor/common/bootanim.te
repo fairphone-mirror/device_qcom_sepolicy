@@ -29,3 +29,6 @@
 binder_call(bootanim, mediaserver);
 allow bootanim mediaserver_service:service_manager find;
 userdebug_or_eng(`allow bootanim self:process execmem;')
+
+allow bootanim sysfs:file open;
+allow bootanim sysfs:file getattr;

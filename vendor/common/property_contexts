@@ -243,3 +243,9 @@ vendor.qvr                       u:object_r:qvr_prop:s0
 
 #Lazy hal property for BT
 ro.vendor.bt.enablelazyhal       u:object_r:bluetooth_prop:s0 exact bool
+
+ro.sf.lcd_density             u:object_r:sf_lcd_density_prop:s0
+#from 7
+ctl.mpdecision             u:object_r:mpdecision_prop:s0
+qualcomm.perf.cores_online u:object_r:mpdecision_prop:s0
+sys.usb_uicc.              u:object_r:uicc_prop:s0

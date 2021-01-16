@@ -162,6 +162,7 @@ type vendor_qdcmss_prop, property_type;
 
 # Wifi Softap
 type vendor_softap_prop, property_type;
+type vendor_wifi_prop, property_type;
 #mm-parser
 type mm_parser_prop, property_type;
 
@@ -189,3 +190,8 @@ type vendor_wifi_version, property_type;
 
 #capabilityconfigstore hal (CCHAL)
 type vendor_cap_configstore_dbg_prop, property_type;
+
+type sf_lcd_density_prop, property_type;
+#from 7
+type mpdecision_prop, property_type;
+type uicc_prop, property_type, property_type;

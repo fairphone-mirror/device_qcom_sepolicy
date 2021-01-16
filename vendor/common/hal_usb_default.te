@@ -29,3 +29,11 @@ allow hal_usb_default sysfs_usbpd_device:dir r_dir_perms;
 allow hal_usb_default sysfs_usbpd_device:lnk_file r_file_perms;
 allow hal_usb_default sysfs_usbpd_device:file rw_file_perms;
 r_dir_file(hal_usb_default, sysfs_usb_supply);
+
+# For 10
+#User build bringup changes
+
+allow init hal_usb_default_exec:file { getattr open read execute map };
+allow hal_usb_default hal_usb_default_exec:file { entrypoint open read execute getattr map };
+type_transition init hal_usb_default_exec:process hal_usb_default;
+allow init hal_usb_default_exec:process transition;

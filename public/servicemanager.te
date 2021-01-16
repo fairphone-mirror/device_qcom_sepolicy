@@ -1,0 +1,4 @@
+# For 10
+allow servicemanager mediaswcodec:dir {search read open getattr};
+allow servicemanager mediaswcodec:file {read open getattr};
+allow servicemanager mediaswcodec:process getattr;

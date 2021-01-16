@@ -1,0 +1,4 @@
+# For 10
+allow storaged {sysfs device}:file {read open write getattr};
+allow storaged debugfs_mmc:file {read open getattr};
+allow storaged debugfs_mmc:dir search;

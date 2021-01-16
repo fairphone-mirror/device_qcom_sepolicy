@@ -28,3 +28,8 @@
 allow zygote  system_prop:property_service set;
 get_prop(zygote, vendor_mpctl_prop)
 get_prop(zygote, vendor_video_prop)
+
+allow zygote sf_lcd_density_prop:file read;
+allow zygote sf_lcd_density_prop:file open;
+
+allow zygote sf_lcd_density_prop:file getattr;

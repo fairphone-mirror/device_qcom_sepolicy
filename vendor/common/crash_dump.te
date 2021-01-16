@@ -1,0 +1,5 @@
+# For 10
+allow crash_dump {
+	sf_lcd_density_prop
+	gpu_device
+}:file {open getattr};

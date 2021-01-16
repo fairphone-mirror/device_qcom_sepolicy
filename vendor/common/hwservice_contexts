@@ -100,3 +100,6 @@ vendor.qti.hardware.capabilityconfigstore::ICapabilityConfigStore u:object_r:hal
 vendor.qti.hardware.bluetooth_sar::IBluetoothSar             u:object_r:hal_bluetooth_hwservice:s0
 vendor.qti.hardware.qseecom::IQSEECom                        u:object_r:hal_qseecom_hwservice:s0
 vendor.qti.hardware.perf::IPerfCallback                      u:object_r:hal_perfcallback_hwservice:s0
+
+# For 10
+vendor.lineage.power::ILineagePower                                     u:object_r:hal_power_hwservice:s0

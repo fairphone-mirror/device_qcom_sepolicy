@@ -1,0 +1,25 @@
+# For 10
+#User build bringup changes
+
+allow init hal_power_default_exec:file { getattr open read execute map };
+allow hal_power_default hal_power_default_exec:file { entrypoint open read execute getattr map };
+type_transition init hal_power_default_exec:process hal_power_default;
+allow init hal_power_default_exec:process transition;
+
+allow hal_power_default mpctl_socket:dir search;
+allow hal_power_default mpctl_socket:sock_file write;
+
+allow hal_power_default mpdecision:unix_stream_socket connectto;
+allow hal_power_default perfd:unix_stream_socket connectto;
+
+
+allow hal_power_default sysfs_graphics:dir search;
+allow hal_power_default sysfs_graphics:file r_file_perms;
+
+
+# To do powerhint on nodes defined in powerhint.json
+allow hal_power_default sysfs_msm_subsys:dir search;
+allow hal_power_default sysfs_msm_subsys:file rw_file_perms;
+allow hal_power_default sysfs_devices_system_cpu:file rw_file_perms;
+allow hal_power_default cgroup:dir search;
+allow hal_power_default cgroup:file rw_file_perms;

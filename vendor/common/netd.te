@@ -15,7 +15,7 @@ hal_client_domain(netd, wifidisplayhalservice);
 #allow netd to use privileged sock ioctls
 allowxperm netd self: { unix_stream_socket } ioctl priv_sock_ioctls;
 
-allow netd self:capability fsetid;
+allow netd self:capability {fsetid sys_resource};
 #allow netd hostapd:unix_dgram_socket sendto;
 
 # Allow netd to chmod dir /data/misc/dhcp
@@ -28,3 +28,6 @@ type_transition netd wifi_data_file:dir wpa_socket "sockets";
 # the kernel might generate a false report of a create
 # denial. Silence these denials
 dontaudit netd system_file:dir write;
+
+# For 10
+allow netd device:file {write open};

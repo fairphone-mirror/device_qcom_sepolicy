@@ -164,3 +164,8 @@ get_prop(system_server, vendor_audio_prop)
 
 # allow system_server to access IWifiStats HAL service
 hal_client_domain(system_server, hal_wifilearner)
+
+# For 10
+allow system_server sensors_device:chr_file getattr;
+allow system_server sensors_socket:sock_file write;
+allow system_server proc:file open;

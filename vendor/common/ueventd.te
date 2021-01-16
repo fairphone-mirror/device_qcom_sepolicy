@@ -21,3 +21,12 @@ allow ueventd {
 
 # For setting up various WIGIG files
 allow ueventd sysfs_bond0:file rw_file_perms;
+
+allow ueventd proc:file open;
+allow bootanim sysfs:file read;
+allow ueventd proc:file getattr;
+allow ueventd kernel:system module_request;
+allow ueventd proc:file read;
+allow time_daemon diag_device:chr_file open;
+
+allow ueventd tmpfs:blk_file { getattr setattr };
