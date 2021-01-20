@@ -51,3 +51,6 @@ allow shell_exec self:file entrypoint;
 allow shell sysfs_battery_supply:dir search;
 allow shell sysfs_battery_supply:file r_file_perms;
 allow shell sysfs_usb_supply:dir search;
+
+# Adb
+allow shell ctl_adbd_prop:file {open getattr};

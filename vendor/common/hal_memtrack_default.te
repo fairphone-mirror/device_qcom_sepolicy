@@ -1,0 +1,15 @@
+# For 10
+allow hal_memtrack_default qti_debugfs:file {read open};
+allow hal_memtrack_default {
+	hwservicemanager
+	servicemanager
+	vndservicemanager
+	system_app
+}:file r_file_perms;
+allow hal_memtrack_default {
+	vndservicemanager
+	hwservicemanager
+	servicemanager
+	system_app
+}:dir search;
+allow hal_memtrack_default wcnss_service:file read;

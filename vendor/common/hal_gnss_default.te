@@ -6,4 +6,6 @@ allow hal_gnss_default location_data_file:dir create_dir_perms;
 allow hal_gnss_default location_data_file:fifo_file create_file_perms;
 
 # For 10
-allow hal_gnss_default system_data_file:dir write;
+allow hal_gnss_default system_data_file:dir {write add_name create};
+allow hal_gnss_default system_data_file:fifo_file create_file_perms;
+allow hal_gnss_default system_data_file:file r_file_perms;
