@@ -33,3 +33,8 @@
 
 /sys/class/board_id/version     u:object_r:hardware_version:s0
 
+#MMITest
+/proc/android_touch/self_test  u:object_r:tct_mmitest_sysfs:s0
+/sys/class/power_supply/usb/connector_temp    u:object_r:tct_mmitest_sysfs:s0
+/sys/class/npi_down_status/status     u:object_r:tct_mmitest_sysfs:s0
+
