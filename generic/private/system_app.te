@@ -1,0 +1,2 @@
+allow system_app hardware_version:file { read open getattr };
+
