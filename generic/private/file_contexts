@@ -67,3 +67,6 @@
 /data/nfc(/.*)?                                 u:object_r:nfc_data_file:s0
 /data/misc/(qcc|qdma)(/.*)?                           u:object_r:vendor_qcc_data_file:s0
 /data/misc/sxraux(/.*)?                         u:object_r:vendor_sys_sxrauxd_data_file:s0
+
+/sys/class/board_id/version     u:object_r:hardware_version:s0
+
