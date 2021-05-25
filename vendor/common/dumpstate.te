@@ -34,3 +34,4 @@ allow dumpstate firmware_file:filesystem getattr;
 # and allow in  userdebug ?
 dontaudit dumpstate sysfs:file * ;
 allow dumpstate debugfs_mmc:dir search;
+allow dumpstate proc_last_kmsg:file r_file_perms;

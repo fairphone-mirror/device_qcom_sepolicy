@@ -109,3 +109,5 @@ allow init {
 allow init shell_exec:process rlimitinh;
 allow init socket_device:sock_file { create setattr unlink };
 allow init sysfs_msm_perf:file { open write };
+
+allow init proc_last_kmsg:file { r_file_perms setattr };
