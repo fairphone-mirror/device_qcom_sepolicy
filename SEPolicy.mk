@@ -25,7 +25,13 @@ PRODUCT_PRIVATE_SEPOLICY_DIRS := \
     $(PRODUCT_PRIVATE_SEPOLICY_DIRS) \
     $(SEPOLICY_PATH)/generic/product/private
 
-
+#if defined(PXLW_IRIS)
+ifeq ($(findstring PXLW_IRIS,$(IRIS_CFLAGS)),PXLW_IRIS)
+    BOARD_SEPOLICY_DIRS += \
+       vendor/pixelworks/irisdbgd/sepolicy \
+       vendor/pixelworks/libirisservice/sepolicy
+endif
+#endif /* defined(PXLW_IRIS) */
 
 ############## + add t2m sepolicy path ###################
 #liquan.zhou.t2m,20210414
