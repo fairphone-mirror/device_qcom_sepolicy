@@ -74,6 +74,13 @@
 
 /sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:49476/vendor		u:object_r:hardware_version:s0
 
+/sys/sensor_module/camera_front		u:object_r:hardware_version:s0
+
+/sys/sensor_module/camera_aux		u:object_r:hardware_version:s0
+
+/sys/sensor_module/camera_main		u:object_r:hardware_version:s0
+
+
 #MMITest
 #/proc/android_touch/self_test  u:object_r:tct_mmitest_sysfs:s0
 /sys/class/power_supply/usb/connector_temp    u:object_r:tct_mmitest_sysfs:s0
