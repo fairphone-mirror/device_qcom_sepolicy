@@ -31,7 +31,7 @@
 
 /storage/emulated(/.*)?         u:object_r:media_rw_data_file:s0
 
-/sys/class/board_id/version     u:object_r:hardware_version:s0
+/sys/class/board_id/version     u:object_r:tct_mmitest_sysfs:s0
 
 /sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:49476/model		u:object_r:hardware_version:s0
 
