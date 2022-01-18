@@ -23,6 +23,3 @@ allow healthd device:dir read;
 allow healthd proc:file open;
 
 allow healthd sysfs:file { getattr open read };
-
-allow healthd device:dir open;
-allow healthd sysfs_leds:file { open read write };
