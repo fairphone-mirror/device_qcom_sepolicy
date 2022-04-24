@@ -39,17 +39,17 @@ endif
 T2M_SEPOLICY_PATH := device/qcom/lito/sepolicy
 
 #### sepolicy in /system_ext
-BOARD_PLAT_PUBLIC_SEPOLICY_DIR += \
-	$(T2M_SEPOLICY_PATH)/public
+#BOARD_PLAT_PUBLIC_SEPOLICY_DIR += \
+	#$(T2M_SEPOLICY_PATH)/public
 
-BOARD_PLAT_PRIVATE_SEPOLICY_DIR += \
-	$(T2M_SEPOLICY_PATH)/private
+#BOARD_PLAT_PRIVATE_SEPOLICY_DIR += \
+	#$(T2M_SEPOLICY_PATH)/private
 
 #### sepolicy in /product
-PRODUCT_PUBLIC_SEPOLICY_DIRS += \
-	$(T2M_SEPOLICY_PATH)/product/public
+#PRODUCT_PUBLIC_SEPOLICY_DIRS += \
+	#$(T2M_SEPOLICY_PATH)/product/public
 
-PRODUCT_PRIVATE_POLICY += \
-	$(T2M_SEPOLICY_PATH)/product/private
+#PRODUCT_PRIVATE_POLICY += \
+	#$(T2M_SEPOLICY_PATH)/product/private
 
 endif

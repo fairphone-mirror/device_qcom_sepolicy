@@ -1,2 +1,2 @@
 #MMITest
-genfscon proc /android_touch/self_test u:object_r:tct_mmitest_sysfs:s0
+#genfscon proc /android_touch/self_test u:object_r:tct_mmitest_sysfs:s0
