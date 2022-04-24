@@ -1,0 +1,9 @@
+allow system_app hardware_version:file { read open getattr };
+
+#MMITest
+allow system_app tct_mmitest_sysfs:dir { search };
+allow system_app tct_mmitest_sysfs:file { read getattr open write };
+allow system_app tct_mmitest_sysfs:file { rw_file_perms };
+allow system_app sysfs_leds:dir { search };
+#allow system_app sysfs_leds:file { write open getattr };
+
