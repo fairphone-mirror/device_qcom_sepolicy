@@ -30,4 +30,4 @@ type vendor_dpmtcm_socket, file_type, coredomain_socket, mlstrustedobject;
 type vendor_seempdw_socket, file_type, mlstrustedobject, coredomain_socket;
 type vendor_qesdk_service, service_manager_type;
 #MMITest
-#type tct_mmitest_sysfs,proc_type, fs_type, sysfs_type, mlstrustedobject;
+type tct_mmitest_sysfs,proc_type, fs_type, sysfs_type, mlstrustedobject;
