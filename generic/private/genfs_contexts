@@ -1,4 +1,5 @@
 #MMITest
 genfscon proc /android_touch/self_test u:object_r:tct_mmitest_sysfs:s0
+genfscon proc /android_touch/vendor u:object_r:tct_mmitest_sysfs:s0
 genfscon sysfs /devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/vendor u:object_r:tct_mmitest_sysfs:s0
 genfscon sysfs /devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:0/model u:object_r:tct_mmitest_sysfs:s0
