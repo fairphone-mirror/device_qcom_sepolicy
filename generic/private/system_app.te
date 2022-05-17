@@ -50,6 +50,10 @@ unix_socket_connect(system_app, vendor_dpmtcm, vendor_tcmd);
 
 allow system_app hardware_version:file { read open getattr };
 
+#for feedback
+allow system_app feedback_app_data_file:dir create_dir_perms;
+allow system_app feedback_app_data_file:file create_file_perms;
+
 #MMITest
 allow system_app tct_mmitest_sysfs:dir { search };
 allow system_app tct_mmitest_sysfs:file { read getattr open write };
