@@ -103,7 +103,11 @@ allow feedback_app clipboard_service:service_manager find;
 allow feedback_app device_policy_service:service_manager find;
 allow feedback_app search_service:service_manager find;
 allow feedback_app activity_task_service:service_manager find;
-
+allow feedback_app vendor_perf_service:service_manager find;
+allow feedback_app game_service:service_manager find;
+allow feedback_app content_capture_service:service_manager find;
+allow feedback_app gpu_service:service_manager find;
+allow feedback_app hint_service:service_manager find;
 
 ####add oem access here####
 
@@ -185,3 +189,4 @@ set_prop(feedback_app, wifi_prop);
 # END 20201013 mik.lee [WLAN] Implemented WLAN log feature
 
 allow feedback_app sysfs:file getattr;
+allow feedback_app system_data_file:dir { search getattr };
