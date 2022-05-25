@@ -1,1 +1,1 @@
-type feedback_app, domain, coredomain;;
+type feedback_app, domain, coredomain, mlstrustedsubject;
