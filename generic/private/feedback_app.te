@@ -127,8 +127,8 @@ allow feedback_app system_app_data_file:dir create_dir_perms;
 allow feedback_app shell_data_file:dir search;
 allow feedback_app media_rw_data_file:dir search;
 allow feedback_app media_rw_data_file:file open;
-allow feedback_app app_data_file:dir r_dir_perms;
-allow feedback_app app_data_file:file r_file_perms;
+#allow feedback_app app_data_file:dir r_dir_perms;
+#allow feedback_app app_data_file:file r_file_perms;
 
 allow feedback_app proc_net:file r_file_perms;
 
