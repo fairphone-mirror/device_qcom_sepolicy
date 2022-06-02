@@ -27,4 +27,6 @@
     smcd_copy_logs_exec
     smcd_exec
     qns_data_file
+    mmi_app_data_file
+    vendor_sysfs_battery_supply
     vendor_qcc_lmtp_app))

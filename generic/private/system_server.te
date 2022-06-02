@@ -74,3 +74,8 @@ allow system_server binderfs_logs:file r_file_perms;
 
 # Allow system server to access for rcs service
 get_prop(system_server, vendor_persist_rcs_prop)
+
+allow system_server tct_mmitest_sysfs:dir { search };
+allow system_server tct_mmitest_sysfs:file { read getattr open write };
+allow system_server tct_mmitest_sysfs:file { rw_file_perms };
+allow system_server vendor_sysfs_battery_supply:file { rw_file_perms };
