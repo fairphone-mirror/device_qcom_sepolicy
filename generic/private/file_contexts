@@ -98,5 +98,5 @@
 /sys/devices/platform/soc/a600000.ssusb/a600000.dwc3/udc/a600000.dwc3/current_speed     u:object_r:tct_mmitest_sysfs:s0
 
 /system/bin/exfatck	--	u:object_r:fsck_exec:s0
-/system/bin/mkexfat	--	u:object_r:fsck_exec:s0
+/system/bin/mkexfat	--	u:object_r:e2fs_exec:s0
 /sys/module/msm_poweroff/parameters/download_mode  u:object_r:tct_mmitest_sysfs:s0
