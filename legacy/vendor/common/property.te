@@ -91,6 +91,8 @@ vendor_restricted_prop(vendor_wifi_ftmd_prop);
 
 vendor_internal_prop(vendor_wifi_version);
 
+vendor_internal_prop(vendor_wifi_config_prop);
+
 # WIGIG
 vendor_internal_prop(vendor_wigig_prop);
 vendor_internal_prop(vendor_ctl_vendor_wigigsvc_prop);

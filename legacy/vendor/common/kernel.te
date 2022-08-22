@@ -43,3 +43,6 @@ r_dir_file(kernel, vendor_firmware_file)
 # when the current cpu is hotplugged out
 allow kernel domain:process setsched;
 allow kernel self:capability kill;
+
+allow kernel sysfs_battery_supply:dir search;
+allow kernel sysfs_battery_supply:file { open read };
