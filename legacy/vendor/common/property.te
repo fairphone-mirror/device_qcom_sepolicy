@@ -91,6 +91,8 @@ type vendor_wifi_ftmd_prop, property_type;
 
 type vendor_wifi_version, property_type;
 
+type vendor_wifi_config_prop, property_type;
+
 # WIGIG
 type vendor_wigig_prop, property_type;
 type vendor_ctl_vendor_wigigsvc_prop, property_type;
