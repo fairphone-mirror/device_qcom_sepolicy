@@ -26,3 +26,5 @@
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 type vendor_seemp_data_file, core_data_file_type, data_file_type, file_type;
+type hardware_version, fs_type, sysfs_type;
+

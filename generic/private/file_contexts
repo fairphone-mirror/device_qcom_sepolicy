@@ -30,3 +30,23 @@
 /(product|system/product)/etc/init\.qcom\.testscripts\.sh         u:object_r:qti-testscripts_exec:s0
 
 /storage/emulated(/.*)?         u:object_r:media_rw_data_file:s0
+
+/sys/class/board_id/version     u:object_r:tct_mmitest_sysfs:s0
+
+/sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:49476/model		u:object_r:hardware_version:s0
+
+/sys/devices/platform/soc/1d84000.ufshc/host0/target0:0:0/0:0:0:49476/vendor		u:object_r:hardware_version:s0
+
+/sys/sensor_module/camera_front		u:object_r:hardware_version:s0
+
+/sys/sensor_module/camera_aux		u:object_r:hardware_version:s0
+
+/sys/sensor_module/camera_main		u:object_r:hardware_version:s0
+
+
+#MMITest
+#/proc/android_touch/self_test  u:object_r:tct_mmitest_sysfs:s0
+/sys/class/power_supply/usb/connector_temp    u:object_r:tct_mmitest_sysfs:s0
+/sys/class/npi_down_status/status     u:object_r:tct_mmitest_sysfs:s0
+/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-05/c440000.qcom,spmi:qcom,pm6150l@5:qcom,leds@d300/leds(/.*)?   u:object_r:tct_mmitest_sysfs:s0
+#/sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-05/c440000.qcom,spmi:qcom,pm6150l@5:qcom,wled@d800/backlight/backlight(/.*)?    u:object_r:tct_mmitest_sysfs:s0
