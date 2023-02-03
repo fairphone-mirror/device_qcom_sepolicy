@@ -81,3 +81,6 @@ user=_app seinfo=platform name=com.qualcomm.qti.workloadclassifier domain=vendor
 
 #Add new domain for xrcb app
 user=_app seinfo=platform name=com.qualcomm.qti.xrcb domain=vendor_xrcb_app type=app_data_file levelFrom=all
+
+# MMITest
+user=system seinfo=platform name=com.android.mmi domain=tctmmi_app type=mmi_app_data_file
