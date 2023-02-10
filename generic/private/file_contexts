@@ -75,3 +75,7 @@
 /data/nfc(/.*)?                                 u:object_r:nfc_data_file:s0
 /data/misc/(qcc|qdma)(/.*)?                           u:object_r:vendor_qcc_data_file:s0
 /data/misc/sxraux(/.*)?                         u:object_r:vendor_sys_sxrauxd_data_file:s0
+
+#mmitest tp firmware
+/sys/devices/platform/goodix_ts\.0/chip_info      u:object_r:vendor_tct_mmitest_sysfs:s0
+
