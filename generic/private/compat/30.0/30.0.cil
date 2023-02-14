@@ -1,3 +1,6 @@
+(expandtypeattribute (tct_mmitest_sysfs_30_0) true)
+(typeattribute tct_mmitest_sysfs_30_0)
+(typeattributeset tct_mmitest_sysfs_30_0 (tct_mmitest_sysfs))
 (typeattributeset vendor_persist_camera_prop_30_0 (vendor_persist_camera_prop))
 (expandtypeattribute (vendor_persist_camera_prop_30_0) true)
 (typeattributeset vendor_usta_app_service_30_0 (vendor_usta_app_service))

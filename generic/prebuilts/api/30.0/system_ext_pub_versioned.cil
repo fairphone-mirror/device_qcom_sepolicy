@@ -30,6 +30,8 @@
 (type vendor_wfdservice)
 (type vendor_sigmahal_qti)
 (type vendor_dataservice_app)
+(type tct_mmitest_sysfs)
+(typeattribute tct_mmitest_sysfs_30_0)
 (typeattribute vendor_smcinvoke_device_30_0)
 (typeattribute vendor_qtelephony_30_0)
 (typeattribute vendor_dpmd_30_0)

@@ -1,4 +1,6 @@
-
+(expandtypeattribute (tct_mmitest_sysfs_32_0) true)
+(typeattribute tct_mmitest_sysfs_32_0)
+(typeattributeset tct_mmitest_sysfs_32_0 (tct_mmitest_sysfs))
 (expandtypeattribute (vendor_bt_prop_32_0) true)
 (expandtypeattribute (vendor_dataservice_app_32_0) true)
 (expandtypeattribute (vendor_dpmd_32_0) true)

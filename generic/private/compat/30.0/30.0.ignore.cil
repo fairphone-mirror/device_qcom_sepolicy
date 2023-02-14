@@ -14,7 +14,6 @@
     vendor_qesdk_service
     vendor_qcc_authmgr_app
     vendor_qcc_netstat_app
-    tct_mmitest_sysfs
     sysfs_t2m_onetouchfeedback
     feedback_app_data_file
     smcd_socket

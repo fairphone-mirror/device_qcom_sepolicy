@@ -39,6 +39,8 @@
 (type vendor_hal_telephony_service)
 (type vendor_persist_tcm_prop)
 (type vendor_persist_rcs_prop)
+(type tct_mmitest_sysfs)
+(typeattribute tct_mmitest_sysfs_31_0)
 (typeattribute vendor_smcinvoke_device_31_0)
 (typeattribute vendor_qtelephony_31_0)
 (typeattribute vendor_dpmd_31_0)

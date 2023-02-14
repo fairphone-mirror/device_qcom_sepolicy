@@ -7,7 +7,6 @@
   ( new_objects
     vendor_hal_minkipc_service
     vendor_afp_prop
-    tct_mmitest_sysfs
     sysfs_t2m_onetouchfeedback
     feedback_app_data_file
     smcd_socket
