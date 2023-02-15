@@ -7,9 +7,4 @@
   ( new_objects
     vendor_hal_minkipc_service
     mmi_app_data_file
-    vendor_sysfs_battery_supply
-    vendor_tct_mmitest_sysfs
-    vendor_sysfs_graphics
-    vendor_sysfs_usb_controller
-    vendor_sysfs_usb_supply
     vendor_afp_prop))

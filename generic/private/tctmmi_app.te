@@ -33,7 +33,6 @@ allow tctmmi_app init:unix_stream_socket { connectto };
 allow tctmmi_app cgroup:file { write open };
 set_prop(tctmmi_app, debug_prop)
 set_prop(tctmmi_app, system_prop)
-allow tctmmi_app vendor_sysfs_battery_supply:dir { search };
 allow tctmmi_app mnt_vendor_file:dir { search };
 #get_prop(tctmmi_app, vendor_spectralink_prop)
 get_prop(tctmmi_app, vendor_persist_camera_prop)
