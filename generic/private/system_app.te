@@ -52,3 +52,7 @@ hal_client_domain(system_app, vendor_hal_wifimyftm);
 ')
 
 unix_socket_connect(system_app, vendor_dpmtcm, vendor_tcmd);
+
+#for feedback
+allow system_app feedback_app_data_file:dir create_dir_perms;
+allow system_app feedback_app_data_file:file create_file_perms;
