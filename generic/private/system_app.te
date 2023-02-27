@@ -47,3 +47,7 @@ get_prop(system_app, vendor_wigig_core_prop);
 hal_client_domain(system_app, hal_face)
 
 unix_socket_connect(system_app, vendor_dpmtcm, vendor_tcmd);
+
+#for feedback
+allow system_app feedback_app_data_file:dir create_dir_perms;
+allow system_app feedback_app_data_file:file create_file_perms;

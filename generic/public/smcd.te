@@ -1,0 +1,6 @@
+type smcd, domain,mlstrustedsubject;
+type smcd_exec, exec_type, file_type ,system_file_type;
+
+#add for copy logs
+type smcd_copy_logs_exec, exec_type, file_type, system_file_type;
+
