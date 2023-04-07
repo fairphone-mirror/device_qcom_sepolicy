@@ -25,6 +25,13 @@
 # OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
 # IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+persist.vendor.sensors.calset u:object_r:exported_system_prop:s0 exact bool
+vendor.sensors.caldata u:object_r:exported_system_prop:s0 exact string
+
+persist.vendor.sensors.back.calset u:object_r:exported_system_prop:s0 exact bool
+vendor.sensors.back.caldata u:object_r:exported_system_prop:s0 exact string
+
+ 
 ro.vendor.qti.va_aosp.support       u:object_r:vendor_exported_system_prop:s0 exact bool
 ro.vendor.qti.va_odm.support       u:object_r:vendor_exported_odm_prop:s0 exact bool
 ro.vendor.perf.scroll_opt        u:object_r:vendor_exported_system_prop:s0 exact bool
