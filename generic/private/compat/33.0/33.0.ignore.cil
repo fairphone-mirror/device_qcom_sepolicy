@@ -5,5 +5,14 @@
 (typeattribute new_objects)
 (typeattributeset new_objects
   ( new_objects
+  	feedback_app 
+  	feedback_app_data_file 
+  	mmi_app_data_file qns_data_file 
+  	smcd smcd_copy_logs_exec 
+  	smcd_exec smcd_socket 
+  	sysfs_bat_date sysfs_sam 
+  	sysfs_t2m_onetouchfeedback 
+  	tct_data_endusertest 
+  	wifi_vendor_data_file
     vendor_hal_qvirtservice_qti
     vendor_hal_qvirt_service))
