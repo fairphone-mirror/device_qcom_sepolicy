@@ -41,8 +41,6 @@ allow vendor_qcc_app vendor_qcc_data_file:file create_file_perms;
 
 # allow access to socket
 unix_socket_connect(vendor_qcc_app, vendor_dpmtcm, vendor_dpmd)
-# allow access to mediadrmserver for qdmastats/wvstats
-allow vendor_qcc_app mediadrmserver_service:service_manager find;
 
 # allow vendor_qcc_app to access system_app_data_file
 # necessary for read and write /data/user_de/0/com.---.qti.qdma subdirectory.

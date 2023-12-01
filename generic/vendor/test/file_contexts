@@ -53,7 +53,6 @@
 /(vendor|system/vendor)/bin/ndc                                 u:object_r:vendor_wcnss_service_exec:s0
 /(vendor|system/vendor)/bin/playreadygtest(.*)                  u:object_r:vendor_sectest_exec:s0
 /(vendor|system/vendor)/bin/oem(.*)test                         u:object_r:vendor_sectest_exec:s0
-/(vendor|system/vendor)/bin/widevine(.*)                        u:object_r:vendor_sectest_exec:s0
 /(vendor|system/vendor)/bin/qseecom_sample_client               u:object_r:vendor_sectest_exec:s0
 /(vendor|system/vendor)/bin/isdbtmmtest                         u:object_r:vendor_sectest_exec:s0
 /(vendor|system/vendor)/bin/secure_ui_sample_client u:object_r:vendor_sectest_exec:s0

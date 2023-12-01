@@ -160,9 +160,6 @@ allow { vendor_qmcs_file }self:filesystem associate;
 #vendor capability configstore hal
 type vendor_capabilityconfigstore_data_file, file_type, data_file_type;
 
-#widevine data file
-type vendor_mediadrm_vendor_data_file, file_type, data_file_type;
-
 #time-services data file
 type vendor_time_data_file, file_type, data_file_type;
 
