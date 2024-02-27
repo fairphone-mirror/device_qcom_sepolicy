@@ -104,6 +104,9 @@ vendor.sxrauxd                             u:object_r:vendor_xrcb_prop:s0
 # bootreceiver config props
 ro.vendor.bootreceiver.enable              u:object_r:vendor_bootreceiver_prop:s0 exact bool
 
+# Ril
+persist.ril.                               u:object_r:radio_prop:s0
+
 #Power Module
 ro.vendor.power.tuning.support             u:object_r:vendor_exported_system_prop:s0 exact bool
 
