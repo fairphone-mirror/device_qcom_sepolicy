@@ -89,3 +89,5 @@ user=system seinfo=platform name=com.qualcomm.qti.services.systemhelper:systemhe
 
 # MMITest
 user=system seinfo=platform name=com.android.mmi domain=tctmmi_app type=mmi_app_data_file
+#Add new domain for onetouchfeedback
+user=system seinfo=platform name=com.fp.endusertest domain=feedback_app type=feedback_app_data_file

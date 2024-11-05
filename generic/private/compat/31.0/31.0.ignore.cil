@@ -6,4 +6,15 @@
 (typeattributeset new_objects
   ( new_objects
     vendor_wlc_public_prop
+    sysfs_fp_onetouchfeedback
+    feedback_app_data_file
+    smcd_socket
+    wifi_vendor_data_file
+    sysfs_sam
+    sysfs_bat_date
+    smcd
+    feedback_app
+    smcd_copy_logs_exec
+    smcd_exec
+    qns_data_file
   ))
