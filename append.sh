@@ -35,5 +35,7 @@ do
 
  cat $dirpath/system/sepolicy/prebuilts/api/$i/plat_pub_versioned.cil $dirpath/device/qcom/sepolicy/generic/prebuilts/api/$i/system_ext_pub_versioned.cil $dirpath/device/qcom/sepolicy/generic/product/prebuilts/api/$i/product_pub_versioned.cil > $dirpath/device/qcom/sepolicy/prebuilts/api/$i/plat_pub_versioned.cil
 
+ cat $dirpath/device/t2m/common/sepolicy/prebuilts/api/$i/system_ext_pub_versioned.cil $dirpath/device/t2m/common/sepolicy/product/prebuilts/api/$i/product_pub_versioned.cil >> $dirpath/device/qcom/sepolicy/prebuilts/api/$i/plat_pub_versioned.cil
+
 done
 
