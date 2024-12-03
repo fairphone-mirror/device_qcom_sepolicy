@@ -29,3 +29,12 @@ type vendor_elabel_data_file, file_type, data_file_type, core_data_file_type;
 type vendor_dpmtcm_socket, file_type, coredomain_socket, mlstrustedobject;
 type vendor_seempdw_socket, file_type, mlstrustedobject, coredomain_socket;
 type vendor_qesdk_service, service_manager_type;
+
+#feedback
+type sysfs_fp_onetouchfeedback, file_type, data_file_type, core_data_file_type;
+type feedback_app_data_file, file_type, data_file_type, core_data_file_type, app_data_file_type, mlstrustedobject;
+type smcd_socket, file_type;
+type wifi_vendor_data_file, file_type, data_file_type;
+type sysfs_sam, fs_type, sysfs_type;
+type sysfs_bat_date, fs_type, sysfs_type;
+type qns_data_file, file_type, data_file_type, core_data_file_type;
