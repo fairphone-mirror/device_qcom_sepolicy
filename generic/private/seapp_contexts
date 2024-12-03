@@ -88,3 +88,6 @@ user=_app seinfo=platform name=vendor.qti.bluetooth.xpan domain=vendor_xpanprovi
 
 #Add new domain for system helper service using for Trusted UI
 user=system seinfo=platform name=com.qualcomm.qti.services.systemhelper:systemhelper_service domain=vendor_systemhelper_app type=system_app_data_file
+
+#Add new domain for onetouchfeedback
+user=system seinfo=platform name=com.fp.endusertest domain=feedback_app type=feedback_app_data_file

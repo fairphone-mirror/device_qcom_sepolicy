@@ -79,3 +79,11 @@
 /data/nfc(/.*)?                                 u:object_r:nfc_data_file:s0
 /data/misc/(qcc|qdma)(/.*)?                           u:object_r:vendor_qcc_data_file:s0
 /data/misc/sxraux(/.*)?                         u:object_r:vendor_sys_sxrauxd_data_file:s0
+
+#smcd
+/system/bin/smcd            u:object_r:smcd_exec:s0
+/dev/socket/smcd            u:object_r:smcd_socket:s0
+
+#for onetouchfeedback
+/data/endusertest(/.*)?     u:object_r:sysfs_fp_onetouchfeedback:s0
+/system/bin/smcd_copy_logs.sh     u:object_r:smcd_copy_logs_exec:s0
