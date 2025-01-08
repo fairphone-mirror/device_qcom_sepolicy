@@ -1,0 +1,42 @@
+type tmmi_app, domain;
+app_domain(tmmi_app)
+binder_use(tmmi_app)
+#unix_socket_connect(tmmi_app, tctd, tctd);
+
+#service
+allow tmmi_app {
+    activity_service
+    nfc_service
+    mediaserver_service
+    audio_service
+    autofill_service
+    surfaceflinger_service
+    sensorservice_service
+    wifi_service
+    location_service
+    audioserver_service
+    trust_service
+    app_api_service
+    bluetooth_manager_service
+    radio_service
+    cameraserver_service    
+}:service_manager { find };
+
+allow tmmi_app mmitest_service:service_manager { find };
+allow tmmi_app property_socket:sock_file { write };
+
+allow tmmi_app system_data_file:dir { search };
+allow tmmi_app mmi_app_data_file:dir { getattr search write add_name remove_name };
+allow tmmi_app mmi_app_data_file:file { create read write open setattr getattr map unlink };
+allow tmmi_app init:unix_stream_socket { connectto };
+
+allow tmmi_app cgroup:file { write open };
+set_prop(tmmi_app, debug_prop)
+set_prop(tmmi_app, system_prop)
+allow tmmi_app mnt_vendor_file:dir { search };
+get_prop(tmmi_app, vendor_persist_camera_prop)
+
+
+#get_prop(tmmi_app, vendor_spectralink_prop)
+get_prop(tmmi_app, camera_config_prop)
+#allow tmmi_app usb_control_prop:property_service { set };
