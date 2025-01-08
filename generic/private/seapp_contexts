@@ -93,4 +93,4 @@ user=system seinfo=platform name=com.qualcomm.qti.services.systemhelper:systemhe
 user=system seinfo=platform name=com.fp.endusertest domain=feedback_app type=feedback_app_data_file
 
 # MMITest
-user=system seinfo=platform name=com.android.mmi domain=tctmmi_app type=mmi_app_data_file
+user=system seinfo=platform name=com.android.mmi domain=tmmi_app type=mmi_app_data_file
