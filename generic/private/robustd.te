@@ -1,0 +1,16 @@
+# getver
+type robustd, domain;
+type robustd_exec, system_file_type, exec_type, file_type;
+typeattribute robustd coredomain; 
+#typeattribute robustd binder_in_vendor_violators;
+init_daemon_domain(robustd)
+#rongqiang.ma add for DDRTest
+allow robustd shell_exec:file { execute read open execute_no_trans getattr };
+allow robustd system_file:file { execute_no_trans };
+allow robustd robustd:capability { ipc_lock };
+allow robustd property_socket:sock_file { write };
+allow robustd init:unix_stream_socket { connectto };
+allow robustd system_prop:property_service { set };
+allow robustd toolbox_exec:file getattr;
+allow robustd init:file read;
+#end
