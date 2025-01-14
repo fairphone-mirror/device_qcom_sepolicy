@@ -86,3 +86,8 @@
 #for onetouchfeedback
 /data/endusertest(/.*)?     u:object_r:sysfs_fp_onetouchfeedback:s0
 /system/bin/smcd_copy_logs.sh     u:object_r:smcd_copy_logs_exec:s0
+
+#robust
+/(system_ext|system/system_ext)/bin/robustd                  u:object_r:robustd_exec:s0
+/dev/socket/robustd(/.*)?            u:object_r:robustd_socket:s0
+
