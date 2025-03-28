@@ -22,6 +22,8 @@ allow tmmi_app {
     cameraserver_service    
 }:service_manager { find };
 
+allow tmmi_app mediametrics_service:service_manager find;
+
 allow tmmi_app mmitest_service:service_manager { find };
 allow tmmi_app property_socket:sock_file { write };
 
