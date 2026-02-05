@@ -94,3 +94,6 @@ user=system seinfo=platform name=com.fp.endusertest domain=feedback_app type=fee
 
 # MMITest
 user=system seinfo=platform name=com.android.mmi domain=tmmi_app type=mmi_app_data_file
+
+# Friendly MMITest
+user=_app seinfo=platform name=com.android.mmifriendly domain=tmmi_app type=mmi_app_data_file
